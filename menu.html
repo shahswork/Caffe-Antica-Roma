@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Menu of Caffè Antica Roma - Coffee, beverages, beer, and more. Quality Italian café in Rome.">
+    <meta name="keywords" content="menu, coffee menu, café menu, espresso, cappuccino, beer, beverages, Rome">
+    <title>Menu - Caffè Antica Roma</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="nav-logo">Caffè Antica Roma</div>
+            
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu" aria-expanded="false">
+                ☰
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" data-translate="nav_home">Home</a></li>
+                <li><a href="menu.html" data-translate="nav_menu">Menu</a></li>
+                <li><a href="location.html" data-translate="nav_location">Dove Siamo</a></li>
+                <li><a href="contact.html" data-translate="nav_contact">Contatti</a></li>
+                <li><a href="about.html" data-translate="nav_about">Chi Siamo</a></li>
+                <li>
+                    <button class="language-toggle" id="languageToggle" aria-label="Change language">
+                        EN
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="hero" style="padding: 4rem 2rem;">
+        <div class="hero-content">
+            <h1 data-translate="menu_title">Il Nostro Menu</h1>
+            <p data-translate="menu_subtitle">Scoprite le nostre specialità, preparate con passione e ingredienti di qualità</p>
+        </div>
+    </section>
+
+    <!-- Menu Content -->
+    <section class="section">
+        <div class="container">
+            
+            <!-- Caffetteria Category -->
+            <article class="menu-category">
+                <h3 data-translate="menu_category_caffetteria">☕ Caffetteria</h3>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <span class="menu-item-name" data-translate="item_espresso">Espresso</span>
+                        <span class="menu-item-price">€1,10</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name" data-translate="item_decaf">Decaffeinato</span>
+                        <span class="menu-item-price">€1,20</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name" data-translate="item_cappuccino">Cappuccino</span>
+                        <span class="menu-item-price">€1,80</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name" data-translate="item_cappuccino_orzo">Cappuccino d'orzo</span>
+                        <span class="menu-item-price">€2,00</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name" data-translate="item_macchiato">Macchiato</span>
+                        <span class="menu-item-price">€1,30</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name" data-translate="item_cappuccino_soy">Cappuccino soia</span>
+                        <span class="menu-item-price">€2,00</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name" data-translate="item_espresso_orzo">Espresso d'orzo</span>
+                        <span class="menu-item-price">€1,30</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name" data-translate="item_ginseng">Ginseng</span>
+                        <span class="menu-item-price">€1,50</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name" data-translate="item_ginseng_macchiato">Ginseng macchiato</span>
+                        <span class="menu-item-price">€1,80</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name" data-translate="item_caffe_corretto">Caffè corretto</span>
+                        <span class="menu-item-price">€1,50</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Bevande Calde Category -->
+            <article class="menu-category">
+                <h3 data-translate="menu_category_hot_drinks">🫖 Bevande Calde</h3>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <span class="menu-item-name" data-translate="item_cioccolata">Cioccolata</span>
+                        <span class="menu-item-price">€3,00</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name" data-translate="item_cioccolata_densa">Cioccolata densa</span>
+                        <span class="menu-item-price">€3,50</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name" data-translate="item_tea">Tè caldo</span>
+                        <span class="menu-item-price">€2,50</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Bevande Fredde Category -->
+            <article class="menu-category">
+                <h3 data-translate="menu_category_cold_drinks">🥤 Bevande Fredde</h3>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <span class="menu-item-name" data-translate="item_water_still">Acqua naturale</span>
+                        <span class="menu-item-price">€1,50</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name" data-translate="item_water_sparkling">Acqua frizzante</span>
+                        <span class="menu-item-price">€1,50</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name" data-translate="item_cola">Coca-Cola</span>
+                        <span class="menu-item-price">€3,00</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name" data-translate="item_cola_zero">Coca-Cola Zero</span>
+                        <span class="menu-item-price">€3,00</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name" data-translate="item_fanta">Fanta</span>
+                        <span class="menu-item-price">€3,00</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name" data-translate="item_sprite">Sprite</span>
+                        <span class="menu-item-price">€3,00</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name" data-translate="item_tea_lemon">Estathé limone</span>
+                        <span class="menu-item-price">€3,00</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name" data-translate="item_tea_peach">Estathé pesca</span>
+                        <span class="menu-item-price">€3,00</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Birre Category -->
+            <article class="menu-category">
+                <h3 data-translate="menu_category_beer">🍺 Birre</h3>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <span class="menu-item-name" data-translate="item_beer_small">Birra piccola</span>
+                        <span class="menu-item-price">€4,00</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name" data-translate="item_beer_medium">Birra media</span>
+                        <span class="menu-item-price">€5,00</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Menu Note -->
+            <div style="text-align: center; margin-top: 3rem; padding: 1.5rem; background-color: var(--light-bg); border-radius: 10px;">
+                <p style="font-style: italic; color: #555;" data-translate="menu_note">
+                    Disponibili opzioni vegetariane. Chiedete al nostro personale per ulteriori informazioni.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p data-translate="footer_text">© 2024 Caffè Antica Roma. Tutti i diritti riservati.</p>
+        <p data-translate="footer_address">Via Marco Aurelio, 28, 00184 Roma RM, Italia</p>
+        <p><a href="tel:+39067096418">+39 06 7096418</a></p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/translations.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

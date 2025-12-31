@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Location and directions to Caffè Antica Roma - Via Marco Aurelio, 28, Roma. Wheelchair accessible with outdoor seating.">
+    <meta name="keywords" content="location, address, directions, Rome, Via Marco Aurelio, wheelchair accessible, parking">
+    <title>Location - Caffè Antica Roma</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="nav-logo">Caffè Antica Roma</div>
+            
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu" aria-expanded="false">
+                ☰
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" data-translate="nav_home">Home</a></li>
+                <li><a href="menu.html" data-translate="nav_menu">Menu</a></li>
+                <li><a href="location.html" data-translate="nav_location">Dove Siamo</a></li>
+                <li><a href="contact.html" data-translate="nav_contact">Contatti</a></li>
+                <li><a href="about.html" data-translate="nav_about">Chi Siamo</a></li>
+                <li>
+                    <button class="language-toggle" id="languageToggle" aria-label="Change language">
+                        EN
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="hero" style="padding: 4rem 2rem;">
+        <div class="hero-content">
+            <h1 data-translate="location_title">Dove Siamo</h1>
+            <p data-translate="location_subtitle">Venite a trovarci nel cuore di Roma</p>
+        </div>
+    </section>
+
+    <!-- Location Content -->
+    <section class="section">
+        <div class="container">
+            
+            <!-- Address Section -->
+            <article class="info-section">
+                <h3 data-translate="location_address_title">📍 Indirizzo</h3>
+                <p style="font-size: 1.2rem; margin-top: 1rem;">
+                    <strong>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Via+Marco+Aurelio+28+Roma" 
+                           target="_blank" 
+                           rel="noopener noreferrer"
+                           style="color: var(--primary-color);"
+                           data-translate="location_address">
+                            Via Marco Aurelio, 28, 00184 Roma RM, Italia
+                        </a>
+                    </strong>
+                </p>
+            </article>
+
+            <!-- Map -->
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2970.1799374476515!2d12.491844776548163!3d41.88998386488234!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x132f61b3b3b3b3b3%3A0x3b3b3b3b3b3b3b3b!2sVia%20Marco%20Aurelio%2C%2028%2C%2000184%20Roma%20RM%2C%20Italy!5e0!3m2!1sen!2sus!4v1234567890123!5m2!1sen!2sus"
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Map showing location of Caffè Antica Roma">
+                </iframe>
+            </div>
+
+            <!-- Accessibility Section -->
+            <article class="info-section">
+                <h3 data-translate="location_accessibility_title">♿ Accessibilità</h3>
+                <ul class="info-list">
+                    <li>
+                        <span class="info-icon">✓</span>
+                        <span data-translate="access_entrance">Ingresso accessibile in sedia a rotelle</span>
+                    </li>
+                    <li>
+                        <span class="info-icon">✓</span>
+                        <span data-translate="access_seating">Posti a sedere accessibili in sedia a rotelle</span>
+                    </li>
+                    <li>
+                        <span class="info-icon">✓</span>
+                        <span data-translate="access_parking">Parcheggio accessibile in sedia a rotelle</span>
+                    </li>
+                </ul>
+            </article>
+
+            <!-- Service Options Section -->
+            <article class="info-section">
+                <h3 data-translate="location_services_title">🍽️ Opzioni di Servizio</h3>
+                <ul class="info-list">
+                    <li>
+                        <span class="info-icon">☀️</span>
+                        <span data-translate="service_outdoor">Posti a sedere all'aperto</span>
+                    </li>
+                    <li>
+                        <span class="info-icon">🏪</span>
+                        <span data-translate="service_onsite">Servizi sul posto</span>
+                    </li>
+                    <li>
+                        <span class="info-icon">🥡</span>
+                        <span data-translate="service_takeaway">Asporto</span>
+                    </li>
+                    <li>
+                        <span class="info-icon">🍴</span>
+                        <span data-translate="service_dinein">Consumazione sul posto</span>
+                    </li>
+                    <li>
+                        <span class="info-icon">🚚</span>
+                        <span data-translate="service_delivery">Consegna a domicilio</span>
+                    </li>
+                </ul>
+            </article>
+
+            <!-- Parking Section -->
+            <article class="info-section">
+                <h3 data-translate="location_parking_title">🅿️ Parcheggio</h3>
+                <p style="margin-top: 1rem; color: #555;" data-translate="parking_info">
+                    Parcheggio a pagamento in strada (può essere difficile trovare posto)
+                </p>
+            </article>
+
+            <!-- Other Information Section -->
+            <article class="info-section">
+                <h3 data-translate="location_other_title">ℹ️ Altre Informazioni</h3>
+                <ul class="info-list">
+                    <li>
+                        <span class="info-icon">🐕</span>
+                        <span data-translate="other_pets">Cani ammessi</span>
+                    </li>
+                    <li>
+                        <span class="info-icon">📶</span>
+                        <span data-translate="other_wifi">Wi-Fi disponibile</span>
+                    </li>
+                    <li>
+                        <span class="info-icon">🚻</span>
+                        <span data-translate="other_toilet">Servizi igienici disponibili</span>
+                    </li>
+                    <li>
+                        <span class="info-icon">🍷</span>
+                        <span data-translate="other_bar">Bar sul posto</span>
+                    </li>
+                </ul>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p data-translate="footer_text">© 2024 Caffè Antica Roma. Tutti i diritti riservati.</p>
+        <p data-translate="footer_address">Via Marco Aurelio, 28, 00184 Roma RM, Italia</p>
+        <p><a href="tel:+39067096418">+39 06 7096418</a></p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/translations.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

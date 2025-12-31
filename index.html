@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Caffè Antica Roma - Traditional Italian café in the heart of Rome. Great coffee, desserts, and tea selection.">
+    <meta name="keywords" content="café, coffee, Rome, Italian coffee, espresso, desserts, breakfast, lunch">
+    <title>Caffè Antica Roma - Home</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="nav-logo">Caffè Antica Roma</div>
+            
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu" aria-expanded="false">
+                ☰
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" data-translate="nav_home">Home</a></li>
+                <li><a href="menu.html" data-translate="nav_menu">Menu</a></li>
+                <li><a href="location.html" data-translate="nav_location">Dove Siamo</a></li>
+                <li><a href="contact.html" data-translate="nav_contact">Contatti</a></li>
+                <li><a href="about.html" data-translate="nav_about">Chi Siamo</a></li>
+                <li>
+                    <button class="language-toggle" id="languageToggle" aria-label="Change language">
+                        EN
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" role="banner">
+        <div class="hero-content">
+            <h1 data-translate="hero_title">Caffè Antica Roma</h1>
+            <p data-translate="hero_subtitle">Tradizione, Qualità e Passione nel Cuore di Roma</p>
+            <p data-translate="hero_description">Benvenuti nel nostro caffè tradizionale dove ogni tazza racconta una storia. Venite a scoprire il vero sapore dell'espresso italiano.</p>
+            <div class="hero-buttons">
+                <a href="menu.html" class="btn btn-primary" data-translate="btn_view_menu">Vedi il Menu</a>
+                <a href="contact.html" class="btn btn-secondary" data-translate="btn_contact_us">Contattaci</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Welcome Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title" data-translate="home_welcome_title">Benvenuti da Caffè Antica Roma</h2>
+            <p style="text-align: center; font-size: 1.1rem; max-width: 800px; margin: 0 auto; color: #555;" data-translate="home_welcome_text">
+                Nel cuore di Roma, il Caffè Antica Roma vi accoglie con un'atmosfera accogliente e trendy. Siamo famosi per il nostro ottimo caffè, dessert straordinari e una selezione eccellente di tè.
+            </p>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section" style="background-color: white;">
+        <div class="container">
+            <h2 class="section-title" data-translate="home_features_title">Cosa Ci Rende Speciali</h2>
+            
+            <div class="cards-grid">
+                <!-- Coffee Card -->
+                <article class="card">
+                    <div style="text-align: center; font-size: 3rem; margin-bottom: 1rem;">☕</div>
+                    <h3 data-translate="feature_coffee_title">Caffè Eccellente</h3>
+                    <p data-translate="feature_coffee_text">
+                        Il nostro espresso è preparato con i migliori chicchi, tostati alla perfezione per garantire un sapore unico e memorabile.
+                    </p>
+                </article>
+
+                <!-- Desserts Card -->
+                <article class="card">
+                    <div style="text-align: center; font-size: 3rem; margin-bottom: 1rem;">🍰</div>
+                    <h3 data-translate="feature_desserts_title">Dolci Deliziosi</h3>
+                    <p data-translate="feature_desserts_text">
+                        Dai cornetti freschi ai tiramisù artigianali, i nostri dolci sono preparati quotidianamente con ingredienti di prima qualità.
+                    </p>
+                </article>
+
+                <!-- Atmosphere Card -->
+                <article class="card">
+                    <div style="text-align: center; font-size: 3rem; margin-bottom: 1rem;">🏛️</div>
+                    <h3 data-translate="feature_atmosphere_title">Atmosfera Unica</h3>
+                    <p data-translate="feature_atmosphere_text">
+                        Un ambiente casual e tranquillo, perfetto per la colazione, il pranzo, o per lavorare al laptop. Adatto a famiglie, gruppi e turisti.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p data-translate="footer_text">© 2024 Caffè Antica Roma. Tutti i diritti riservati.</p>
+        <p data-translate="footer_address">Via Marco Aurelio, 28, 00184 Roma RM, Italia</p>
+        <p><a href="tel:+39067096418">+39 06 7096418</a></p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/translations.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
